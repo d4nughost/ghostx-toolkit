@@ -1,10 +1,10 @@
 ![GhostX Banner](https://danu-boy.github.io/anak/kampung.jpg)
 
-<h1 align="center">👻 GhostX Toolkit</h1>
+<h1 align="center">GhostX Toolkit</h1>
 
 ---
 
-## 📦 Instalasi
+## Instalasi
 
 Clone repository:
 
