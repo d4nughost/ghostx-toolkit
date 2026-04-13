@@ -24,3 +24,13 @@ Jalankan tool:
 ```
 python GhostX.py
 ```
+
+## WARNING
+
+**GhostX Toolkit** dibuat hanya untuk **tujuan pembelajaran, penelitian keamanan, dan eksperimen pribadi**.
+
+Dilarang menggunakan tool ini untuk aktivitas **ilegal, peretasan tanpa izin, atau penyalahgunaan sistem**.
+
+Segala risiko dan konsekuensi dari penggunaan tool ini sepenuhnya **menjadi tanggung jawab pengguna**.
+
+Dengan menggunakan tool ini, Anda dianggap **memahami dan menyetujui peringatan ini**.
