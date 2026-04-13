@@ -245,11 +245,11 @@ def banner():
 def view_team_info():
     print(C.PURPLE + f"""
 ╔═══════════════════════════════════════════════════════════════════════════════╗
-║                      D4NU GHOST CYBER SECURITY - REAL TEAM                    ║
+║                      D4NU GHOST CYBER SECURITY                                ║
 ╠═══════════════════════════════════════════════════════════════════════════════╣
-║ Team Name:          {C.BOLD}D4NU GHOST CYBER SECURITY{C.PURPLE}                                 ║
+║ Author:             {C.BOLD}D4NU GHOST{C.PURPLE}                                                ║
 ║ Website:            {C.BLUE}https://www.danughost.com{C.PURPLE}                                 ║
-║ GitHub:             {C.BLUE}https://github.com/danughost{C.PURPLE}                              ║
+║ GitHub:             {C.BLUE}https://github.com/d4nughost{C.PURPLE}                              ║
 ║ Twitter:            {C.BLUE}https://twitter.com/danughost_official{C.PURPLE}                    ║
 ║ Contact Email:      {C.BLUE}info@danughost.com{C.PURPLE}                                        ║
 ╠═══════════════════════════════════════════════════════════════════════════════╣
