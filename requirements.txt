@@ -1,0 +1,10 @@
+colorama
+beautifulsoup4
+paramiko
+selenium
+cryptography
+numpy
+scikit-learn
+scapy
+netifaces
+requests
